@@ -1,0 +1,2 @@
+# PC4-SISTEMATIZACIÓN Y MÉTODOS ESTADÍSTICOS
+Proyecto estadístico PC4
