@@ -1,0 +1,9 @@
+=== PRUEBA BILATERAL DE CORRELACION DE PEARSON (ALFA = 0.05) ===
+Registros recibidos: 11 | Analizados (pares completos): 10 | Excluidos: 1 (E11)
+Media horas: 5.50 (DE = 3.03) | Media puntaje: 15.30 (DE = 2.75)
+n = 10 | r = 0.9406 | p-valor = 0.000051 | IC 95% = [0.7625, 0.9862]
+
+=== INTERPRETACION ===
+Se encontro una asociacion lineal positiva y muy alta (r = 0.9406) entre las horas semanales de practica en R y el puntaje obtenido (n = 10 pares completos; se excluyo a E11 por puntaje faltante).
+Con alfa = 0.05 y p = 0.000051 (IC 95%: [0.7625, 0.9862]), se rechaza la hipotesis nula de correlacion cero, indicando evidencia estadisticamente significativa de asociacion lineal positiva.
+Limitacion: al tratarse de una muestra pequena (n = 10 pares completos de 11 registros simulados) y un diseno no experimental, el resultado muestra asociacion lineal pero no demuestra causalidad ni permite generalizaciones amplias.
